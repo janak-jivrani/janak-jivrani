@@ -25,12 +25,10 @@ Client code stays in private repositories, because it belongs to the clients. Th
 
 ### What we build
 
-| | |
-|---|---|
-| **Mobile and car** | Kotlin, Swift, React Native, Android Auto, Apple CarPlay, Android TV |
-| **AI agents** | Assistants that answer from your own documents, document reading, tests and safety limits |
-| **Web and business systems** | Node.js, TypeScript, React, Angular, PHP, Java, Go |
-| **Games** | Android games made with Godot |
+- **Mobile and car:** Kotlin, Swift, React Native, Android Auto, Apple CarPlay, Android TV
+- **AI agents:** assistants that answer from your own documents, document reading, tests and safety limits
+- **Web and business systems:** Node.js, TypeScript, React, Angular, PHP, Java, Go
+- **Games:** Android games made with Godot
 
 ### Try something now
 
